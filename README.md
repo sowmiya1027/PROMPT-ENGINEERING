@@ -2303,7 +2303,7 @@ An LLM is built through a layered process: it first **learns language broadly** 
 
 ---
 
-# Conclusion: ChatGPT vs Claude
+## Conclusion: ChatGPT vs Claude
 
 | Evaluation Criteria    | ChatGPT                                                                           | Claude                                                              |
 | ---------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
@@ -2313,5 +2313,5 @@ An LLM is built through a layered process: it first **learns language broadly** 
 | Reasoning              | Excellent – Explained concepts logically with step-by-step explanations.          | Very Good – Provided logical explanations with good understanding.  |
 | Speed                  | Very Fast – Generated detailed responses quickly.                                 | Fast – Generated useful responses within a reasonable time.         |
 
-# Result
+## Result
 The five prompts were successfully created and tested using ChatGPT and Claude. The responses were compared based on accuracy, creativity, hallucination, reasoning, speed, and engineering usefulness. The experiment helped identify the strengths and differences between the two AI tools in explaining Generative AI concepts and their applications.
